@@ -1,0 +1,12 @@
+body{
+	background-color:#C4F2CB;
+	
+}
+.titre1{
+	background-color:#CFF2CB;
+	color:red;
+	border:1px solid blue;
+	border-radius:20px;
+	width:40%;
+	padding:10%;
+}
