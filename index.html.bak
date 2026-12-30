@@ -1,16 +1,16 @@
 <html>
 <head>
-<<<<<<< HEAD
 <link rel="stylesheet" href="css\style1.css"/>
 
-=======
-
 <script src="js\script1.js"> </script>
->>>>>>> js
 </head>
 <body>
 
-bonjour CSS
+<<<<<<< HEAD
+<p>bonjour CSS</p>
+=======
+<p> Aurevoir Js</p>
+>>>>>>> js
 Click here to download the latest (2.56.1(2)) x64 version of Git for Windows. This is the most 
 recent maintained build. It was released 30 days ago, on 2026-11-30.
 
