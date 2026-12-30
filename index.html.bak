@@ -1,7 +1,12 @@
 <html>
 <head>
+<<<<<<< HEAD
 <link rel="stylesheet" href="css\style1.css"/>
 
+=======
+
+<script src="js\script1.js"> </script>
+>>>>>>> js
 </head>
 <body>
 
@@ -19,14 +24,14 @@ Portable ("thumbdrive edition")
 Git for Windows/x64 Portable.
 
 Git for Windows/ARM64 Portable.
-
+<div class="titre1">
 Using winget tool
 Install winget tool if you don't already have it, then type this command in command prompt or 
 Powershell.
-winget install --id Git.Git -e --source winget
+winget install --id Git.Git -e --source winget</div>
 <p>
 test
-
+<hr><input type="button" value="Afficher" onClick="afficher()"/> <hr>
 </p>
 </body>
 </html>
