@@ -26,7 +26,7 @@ Powershell.
 winget install --id Git.Git -e --source winget
 <p>
 test
-<hr><input type="button" value="Afficher" onClick="afficher()"/> </hr>
+<hr><input type="button" value="Afficher" onClick="afficher()"/> <hr>
 </p>
 </body>
 </html>
