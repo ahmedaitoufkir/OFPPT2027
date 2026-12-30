@@ -19,11 +19,11 @@ Portable ("thumbdrive edition")
 Git for Windows/x64 Portable.
 
 Git for Windows/ARM64 Portable.
-
+<div class="titre1">
 Using winget tool
 Install winget tool if you don't already have it, then type this command in command prompt or 
 Powershell.
-winget install --id Git.Git -e --source winget
+winget install --id Git.Git -e --source winget</div>
 <p>
 test
 
